@@ -10,7 +10,7 @@ class Aluno:
 
     def ver_infos(self):
         print("===== Informações do aluno =====")
-        return f"Nome: {self.nome}\n Idade: {self.idade}\n Endereço: {self.endereco}"
+        print(f"Nome: {self.nome}\nIdade: {self.idade}\nEndereço: {self.endereco}")
     
 
 aluno1 = Aluno("Ryan", 18, 1234567890, "Rua 31", 10, 7, 7)
