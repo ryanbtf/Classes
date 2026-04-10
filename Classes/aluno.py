@@ -1,10 +1,10 @@
 class Aluno:
-    def __init__(self, nome, idade, cpf, endereco, media, nota1, nota2, nota3, nota4):
+    def __init__(self, nome, idade, cpf, endereco, nota1, nota2, nota3, nota4):
         self.nome = nome
         self.idade = idade
         self.cpf = cpf
         self.endereco = endereco
-        self.media = media
+        self.media = ""
         self.nota1 = nota1
         self.nota2 = nota2
         self.nota3 = nota3
