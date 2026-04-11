@@ -11,7 +11,7 @@ class Carro:
     def ligar_carro(self):
         if self.cinto_colocado == False:
             time.sleep(1)
-            print("Você precisa colocar o cinto primeiro!")
+            print("Você precisa colocar o cinto primeiro para ligar o carro!")
             return
 
         time.sleep(2)
@@ -54,3 +54,8 @@ class Carro:
 meu_carro = Carro("Honda", "Civic", "Preto")
 
 print(f"\nMarca do carro: {meu_carro.marca}\nModelo do carro: {meu_carro.modelo}\nCor do carro: {meu_carro.cor}\n")
+
+meu_carro.abrir_porta()
+meu_carro.fechar_porta()
+meu_carro.colocar_cinto()
+meu_carro.abrir_porta()

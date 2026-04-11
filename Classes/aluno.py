@@ -16,7 +16,7 @@ class Aluno:
 
     def ver_notas(self):
         print("===== Notas do aluno =====\n")
-        print(f"Nota 1: {self.nota1}\nNota 2: {self.nota2}\nNota 3: {self.nota3}\n")
+        print(f"Nota 1: {self.nota1}\nNota 2: {self.nota2}\nNota 3: {self.nota3}\nNota 4: {self.nota4}\n")
 
     def resultado(self):
         self.media = (self.nota1 + self.nota2 + self.nota3 + self.nota4) / 4
@@ -26,6 +26,6 @@ class Aluno:
         if self.media >= 5 and self.media <= 6:
             print(f"\nSua média foi {self.media}, você está aprovado, porém tenha mais atenção no próximo ano!\n")
         elif self.media >= 7:
-            print(f"\nParabéns, sua média foi {self.media}, está aprovado!.\n")
+            print(f"\nParabéns, sua média foi {self.media}, está aprovado!\n")
         else:
             print(f"\nSua média foi {self.media}, você reprovou.\n")
